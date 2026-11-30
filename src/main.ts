@@ -29,6 +29,7 @@ import { MidiOverlay } from './ui/overlay';
 import { dialogFor } from './ui/overlay-model';
 import { buildPanels } from './ui/panels';
 import { buildShell } from './ui/shell';
+import { showMobileNoticeIfNeeded } from './ui/mobile-notice';
 
 /** Leslie Mode data values, in order. */
 const MODES: SpeedCommand[] = ['slow', 'fast', 'brake'];
@@ -330,4 +331,5 @@ shell.setPorts([], 'sim');
 shell.setInputs([], null);
 refreshSave();
 store.setConnection({ kind: 'simulator' });
+showMobileNoticeIfNeeded(); // phones, tablets, narrow windows: once per session
 void midi.init();

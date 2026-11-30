@@ -115,6 +115,12 @@ export const STR = {
     deleteKey: 'Del',
     arrows: '↑ ↓',
   },
+  mobileNotice: {
+    title: 'Made for a desktop screen',
+    body: 'This editor is not optimized for phones and tablets. It needs a computer with a window at least 1,100 px wide, a mouse or trackpad, and Chrome or Edge.',
+    note: 'You can look around, but the layout will not fit and the controls will be hard to use.',
+    continue: 'Continue anyway',
+  },
   overlay: {
     title: 'No Leslie detected',
     intro: {

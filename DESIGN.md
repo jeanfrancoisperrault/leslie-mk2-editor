@@ -164,7 +164,8 @@ Rows are 36px, column titles 42px, so that all of it fits at 1440x900 (chosen by
 shorter faders, and over a third tab).
 Section rules are soft (`surface-soft`, `surface` on the guide); in Sound they keep 10px on both sides; only the console keeps an
 `ink` line. The graphs grow with the window height (56 to 124 px); at 1440x900 Sound fits without scrolling. Below 1260 px the system
-groups take one column. Minimum width 1100 px.
+groups take one column. Minimum width 1100 px. Maximum width 1920 px (`--frame`): on wider screens the frame stays
+centered on `ground`; the bar and the console keep their full-width ground, their contents follow the frame.
 
 ## Elevation
 
@@ -217,6 +218,11 @@ Flat surfaces, told apart by grey steps and 1px lines. The LED glow is the only 
 ### Startup dialog
 - Only when no MIDI port can be reached (unsupported browser, access refused, no port): a port's name does not tell what
   is wired to it. It closes when a port appears or a dump arrives. The waiting screen opens it again for the wiring.
+
+### Mobile notice
+- On a touch-only device or below 1100 px: a full-screen notice on opaque `ground`, same dialog look, that hides the
+  whole page (which drops its 1100 px minimum meanwhile, so a phone shows it at a readable scale). One primary button,
+  "Continue anyway"; once closed it stays closed for the session, and the focus goes to the startup dialog if open.
 
 ### Guide
 - Fixed right column, never a tooltip. "Guide", with the usual side panel icon and an arrow (right closes, left opens), shows and hides it from the top right
