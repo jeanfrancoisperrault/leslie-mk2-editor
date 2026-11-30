@@ -381,6 +381,12 @@ h1, h2, h3 { font-weight: 700; line-height: 1.2; text-wrap: balance; }
 kbd { font-family: var(--font); font-size: 15px; font-weight: 500; border: 1px solid var(--ink-soft); border-radius: 4px; padding: 0 5px; white-space: nowrap; }
 
 /* ---------- Startup dialog ---------- */
+/* Mobile notice: full screen, on an opaque ground, and the only thing on the page
+   while it is open. The page drops its 1100 px minimum meanwhile, so a phone shows
+   the notice at a readable scale. */
+.overlay-backdrop.mobile-notice { z-index: 60; background: var(--ground); }
+body:has(.mobile-notice) { min-width: 0; }
+body:has(.mobile-notice) > :not(.mobile-notice) { display: none !important; } /* beats #app */
 .overlay-backdrop { position: fixed; inset: 0; background: var(--backdrop); display: grid; place-items: center; padding: 24px; z-index: 50; }
 .overlay-dialog { background: var(--ground); border: 1px solid var(--control); border-radius: 12px; width: min(600px, 100%); padding: 28px; }
 .overlay-title { font-size: 24px; }

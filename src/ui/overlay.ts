@@ -100,7 +100,8 @@ export class MidiOverlay {
       }
     });
     document.body.append(this.#backdrop);
-    dismiss.focus();
+    // The mobile notice, when open, sits on top and keeps the focus.
+    if (!document.querySelector('.mobile-notice')) dismiss.focus();
   }
 
   close(): void {

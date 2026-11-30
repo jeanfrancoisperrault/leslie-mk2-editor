@@ -219,6 +219,11 @@ Flat surfaces, told apart by grey steps and 1px lines. The LED glow is the only 
 - Only when no MIDI port can be reached (unsupported browser, access refused, no port): a port's name does not tell what
   is wired to it. It closes when a port appears or a dump arrives. The waiting screen opens it again for the wiring.
 
+### Mobile notice
+- On a touch-only device or below 1100 px: a full-screen notice on opaque `ground`, same dialog look, that hides the
+  whole page (which drops its 1100 px minimum meanwhile, so a phone shows it at a readable scale). One primary button,
+  "Continue anyway"; once closed it stays closed for the session, and the focus goes to the startup dialog if open.
+
 ### Guide
 - Fixed right column, never a tooltip. "Guide", with the usual side panel icon and an arrow (right closes, left opens), shows and hides it from the top right
   of the work area, on the line of the tabs and against the panel, on `surface-soft` when closed and `surface` when
