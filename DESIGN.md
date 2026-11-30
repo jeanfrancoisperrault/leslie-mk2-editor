@@ -164,7 +164,8 @@ Rows are 36px, column titles 42px, so that all of it fits at 1440x900 (chosen by
 shorter faders, and over a third tab).
 Section rules are soft (`surface-soft`, `surface` on the guide); in Sound they keep 10px on both sides; only the console keeps an
 `ink` line. The graphs grow with the window height (56 to 124 px); at 1440x900 Sound fits without scrolling. Below 1260 px the system
-groups take one column. Minimum width 1100 px.
+groups take one column. Minimum width 1100 px. Maximum width 1920 px (`--frame`): on wider screens the frame stays
+centered on `ground`; the bar and the console keep their full-width ground, their contents follow the frame.
 
 ## Elevation
 

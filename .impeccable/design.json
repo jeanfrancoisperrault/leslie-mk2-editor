@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-11-24T11:40:00+00:00",
+  "generatedAt": "2026-11-30T01:22:54+00:00",
   "title": "Design System: Leslie 2101/2103 mk2 Editor",
   "extensions": {
     "colorMeta": {
@@ -145,6 +145,11 @@
       {
         "name": "minimum",
         "value": "1100px"
+      },
+      {
+        "name": "frame-max",
+        "value": "1920px",
+        "purpose": "Widest the app grows; beyond it the frame stays centered, bar and console backgrounds stay full width."
       }
     ]
   },
