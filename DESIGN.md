@@ -1,5 +1,5 @@
 ---
-name: Leslie 2101/2103 mk2 Editor
+name: Let It Spin
 description: Neutral black and white editor; green and red code the rotor mode, slow and fast
 colors:
   ground: "oklch(0.17 0 0)"
@@ -106,7 +106,7 @@ components:
     textColor: "{colors.ink}"
 ---
 
-# Design System: Leslie 2101/2103 mk2 Editor
+# Design System: Let It Spin
 
 ## Overview
 
@@ -152,7 +152,9 @@ menu prints them.
 
 ## Layout
 
-One bar (name, preset, rotor, connection, save), then work area and guide
+One bar (name "Let It Spin" in brand 20px with the 13px `ink-soft` line "MIDI rotary control for Leslie
+2101/2103 mk2" under it, dropped below 1260 px where it would truncate the MIDI port; preset, rotor, connection,
+save), then work area and guide
 (`clamp(320px, 26vw, 400px)`, can be closed), then the closed MIDI console. Two views: Sound and System.
 Rotor settings are two columns, one per rotor, split by a 1px `surface-soft` rule with 32px on each side
 (16px below 1260 px). Each column has its title and repeats the name of every row, so no figure reads as the label of

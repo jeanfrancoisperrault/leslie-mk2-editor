@@ -109,7 +109,9 @@ export function buildShell(store: Store): Shell {
   saveMemory.addEventListener('click', () => shell.onSaveMemory?.());
 
   const header = el('header', { class: 'bar' },
-    el('h1', { class: 'brand', text: STR.appTitle }),
+    el('div', { class: 'brand-block' },
+      el('h1', { class: 'brand', text: STR.appTitle }),
+      el('p', { class: 'brand-tag', text: STR.appTagline })),
     lampGroup(STR.presetAria, p1, p2),
     el('span', { class: 'bar-rule', 'aria-hidden': 'true' }),
     halfMoon.root,

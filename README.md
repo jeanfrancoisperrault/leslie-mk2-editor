@@ -1,4 +1,6 @@
-# Leslie 2101 / 2103 mk2 Editor
+# Let It Spin
+
+MIDI rotary control for Leslie 2101/2103 mk2.
 
 **Version 0.9.1, beta.** It does what it is meant to do, but has been tested on one speaker only. Keep a copy of
 your settings before you use it.

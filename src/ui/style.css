@@ -69,11 +69,11 @@ h1, h2, h3 { font-weight: 700; line-height: 1.2; text-wrap: balance; }
 /* Single-line interface text is centered on its capitals, not on the font's
    line box: Plus Jakarta Sans and Geist Mono sit at different heights in theirs.
    Boxes have whole-pixel heights so borders stay even. */
-.brand, .btn, .connection-text, .lamp-name, .tabs button, .status, .column h2 span, .system-group h2,
+.brand, .brand-tag, .btn, .connection-text, .lamp-name, .tabs button, .status, .column h2 span, .system-group h2,
 .enum button, .param-label, .value-now, .value-was, .console-toggle span, .console-last {
   text-box: trim-both cap alphabetic;
 }
-.brand, .value-now, .value-was { display: block; }
+.brand, .brand-tag, .value-now, .value-was { display: block; }
 
 /* ---------- Top bar ---------- */
 .bar {
@@ -87,7 +87,9 @@ h1, h2, h3 { font-weight: 700; line-height: 1.2; text-wrap: balance; }
   background: var(--surface);
   flex-shrink: 0;
 }
-.brand { font-size: 20px; white-space: nowrap; margin-right: 8px; }
+.brand-block { display: flex; flex-direction: column; gap: 7px; margin-right: 8px; white-space: nowrap; }
+.brand { font-size: 20px; }
+.brand-tag { font-size: 13px; color: var(--ink-soft); }
 .spacer { flex: 1; }
 
 .lamps { display: flex; gap: 8px; }
@@ -428,7 +430,9 @@ body:has(.mobile-notice) > :not(.mobile-notice) { display: none !important; } /*
   .lamps { gap: 2px; }
   .lamps button { gap: 7px; padding: 0 9px; }
   .bar .btn { padding: 0 14px; }
-  .brand { margin-right: 0; font-size: 18px; }
+  .brand-block { margin-right: 0; }
+  .brand-tag { display: none; } /* no room next to the connection label; the tab title keeps it */
+  .brand { font-size: 18px; }
   .connection-text { max-width: 150px; }
   .system { grid-template-columns: 1fr; }
   .pair { column-gap: 16px; }
