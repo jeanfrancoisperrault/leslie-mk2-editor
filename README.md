@@ -40,7 +40,7 @@ Changes go to the speaker live, over MIDI.
 
 ## Open it
 
-**https://jeanfrancoisperrault.github.io/leslie-mk2-editor/**
+**https://jeanfrancoisperrault.github.io/let-it-spin/**
 
 Allow MIDI **and** SysEx when the browser asks. Nothing is installed, and the page sends nothing to any
 server: it talks to the Leslie directly.
@@ -50,8 +50,8 @@ server: it talks to the Leslie directly.
 Node.js 20.19 or later (or 22.12 or later).
 
 ```bash
-git clone https://github.com/jeanfrancoisperrault/leslie-mk2-editor.git
-cd leslie-mk2-editor
+git clone https://github.com/jeanfrancoisperrault/let-it-spin.git
+cd let-it-spin
 npm install
 npm run dev
 ```
