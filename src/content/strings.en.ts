@@ -3,7 +3,8 @@
 import type { RotorSettings } from '../ui/score-model';
 
 export const STR = {
-  appTitle: 'Leslie 2101 / 2103 mk2',
+  appTitle: 'Let It Spin',
+  appTagline: 'MIDI rotary control for Leslie 2101/2103 mk2',
   groups: {
     horn: 'Horn rotor',
     low: 'Low rotor',

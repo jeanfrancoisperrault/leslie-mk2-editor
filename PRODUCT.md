@@ -1,4 +1,4 @@
-# Leslie 2101/2103 mk2 Editor
+# Let It Spin (MIDI rotary control for Leslie 2101/2103 mk2)
 
 Pour qui : un seul organiste, à son bureau, qui règle sa Leslie une fois de temps en temps puis l'oublie.
 
