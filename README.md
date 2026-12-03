@@ -1,4 +1,4 @@
-# Let It Spin
+# LetItSpin
 
 MIDI rotary control for Leslie 2101/2103 mk2.
 
